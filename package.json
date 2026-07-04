@@ -1,0 +1,27 @@
+{
+  "name": "fail-closed-persona-scoped-dlp-egress-policy-engine",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A priority-ordered, database-backed egress DLP decision engine that keys redact/block policy to autonomous-AI-persona identity and emits per-decision provider steering, with a fully fail-closed policy lifecycle.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/fail-closed-persona-scoped-dlp-egress-policy-engine",
+  "keywords": [
+    "data loss prevention",
+    "LLM egress guard",
+    "AI persona scoping",
+    "classification-conditional provider steering",
+    "fail-closed policy lifecycle",
+    "first-match DLP policy",
+    "descending-offset redaction",
+    "PII detection"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

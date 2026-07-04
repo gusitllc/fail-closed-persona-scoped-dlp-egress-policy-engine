@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Fail-Closed, Persona-Scoped DLP Egress Policy Engine with Classification-Conditional Provider Steering"
+abstract: >-
+  This defensive publication discloses a data-loss-prevention (DLP) egress policy engine that governs the outbound text an autonomous AI system may transmit to third-party model providers. Unlike guardrail gateways that scope policy only by API route or human user, the disclosed engine scopes each policy jointly by pipeline route, by the identity of the autonomous AI persona originating the request, and by human user role, then evaluates content detectors (SSN validity, Luhn card check, provider key signatures, trade-secret terms) in strict priority order. The first matching policy returns a single decision object carrying both an action (allow, redact, or block) and the specific provider permitted to receive the text — classification-conditional provider steering. The engine is fail-closed across its entire lifecycle: it seeds an enforcing default policy set when storage is empty, enforces from an in-memory default set during database outage, and preserves a single-active-policy invariant with a partial unique index. Redaction uses descending-offset span splicing to keep recorded offsets valid. Published as dated public prior art. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - data loss prevention
+  - LLM egress guard
+  - AI persona scoping
+  - classification-conditional provider steering
+  - fail-closed policy lifecycle
+  - first-match DLP policy
+  - descending-offset redaction
+  - PII detection
+repository-code: "https://github.com/gusitllc/fail-closed-persona-scoped-dlp-egress-policy-engine"

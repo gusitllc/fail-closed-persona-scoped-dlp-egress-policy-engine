@@ -1,0 +1,14 @@
+{
+  "name": "fail-closed-persona-scoped-dlp-egress-policy-engine",
+  "description": "A priority-ordered, database-backed egress DLP decision engine that keys redact/block policy to autonomous-AI-persona identity and emits per-decision provider steering, with a fully fail-closed policy lifecycle.",
+  "topics": [
+    "dlp",
+    "llm-security",
+    "egress-guard",
+    "ai-governance",
+    "data-loss-prevention",
+    "prior-art"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
